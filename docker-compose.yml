@@ -1,0 +1,32 @@
+﻿services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: health-assistant-ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+
+  health-assistant:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: health-assistant-api
+    depends_on:
+      - ollama
+    ports:
+      - "8000:8000"
+    environment:
+      - KB_MODE=all
+      - LLM_BACKEND=ollama
+      - LLM_MODEL=qwen2.5:3b
+      - LLM_BASE_URL=http://ollama:11434
+      - RAG_STYLE=hybrid
+      - STRICT_QUOTES=false
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
+
+volumes:
+  ollama_data:

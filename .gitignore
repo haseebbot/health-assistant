@@ -1,0 +1,15 @@
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# secrets and local config
+.env
+# large / generated artefacts
+models/*
+!models/.gitkeep
+data/index/*
+!data/index/.gitkeep
+logs/*
+!logs/.gitkeep
+*.zip

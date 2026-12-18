@@ -1,0 +1,322 @@
+disease_id,disease,symptom_id,symptom,severity_weight,n_cases_with_symptom,n_cases,support_ratio,always_present
+D001,Acne,S002,skin_rash,3,4,5,0.8,0
+D001,Acne,S123,blackheads,2,4,5,0.8,0
+D001,Acne,S122,pus_filled_pimples,2,4,5,0.8,0
+D001,Acne,S124,scarring,2,4,5,0.8,0
+D002,AIDS,S026,high_fever,7,4,5,0.8,0
+D002,AIDS,S023,patches_in_throat,6,4,5,0.8,0
+D002,AIDS,S075,extra_marital_contacts,5,4,5,0.8,0
+D002,AIDS,S011,muscle_wasting,3,4,5,0.8,0
+D003,Alcoholic hepatitis,S046,swelling_of_stomach,7,7,8,0.875,0
+D003,Alcoholic hepatitis,S116,history_of_alcohol_consumption,5,7,8,0.875,0
+D003,Alcoholic hepatitis,S012,vomiting,5,7,8,0.875,0
+D003,Alcoholic hepatitis,S040,abdominal_pain,4,7,8,0.875,0
+D003,Alcoholic hepatitis,S115,distention_of_abdomen,4,7,8,0.875,0
+D003,Alcoholic hepatitis,S117,fluid_overload,4,7,8,0.875,0
+D003,Alcoholic hepatitis,S033,yellowish_skin,3,7,8,0.875,0
+D004,Allergy,S005,shivering,5,4,5,0.8,0
+D004,Allergy,S004,continuous_sneezing,4,4,5,0.8,0
+D004,Allergy,S103,watering_from_eyes,4,4,5,0.8,0
+D004,Allergy,S006,chills,3,4,5,0.8,0
+D005,Arthritis,S083,movement_stiffness,5,5,6,0.833,0
+D005,Arthritis,S082,swelling_joints,5,5,6,0.833,0
+D005,Arthritis,S081,stiff_neck,4,5,6,0.833,0
+D005,Arthritis,S080,muscle_weakness,2,5,6,0.833,0
+D005,Arthritis,S121,painful_walking,2,5,6,0.833,0
+D006,Benign paroxysmal positional vertigo (BPPV),S084,spinning_movements,6,6,7,0.857,0
+D006,Benign paroxysmal positional vertigo (BPPV),S035,nausea,5,6,7,0.857,0
+D006,Benign paroxysmal positional vertigo (BPPV),S012,vomiting,5,6,7,0.857,0
+D006,Benign paroxysmal positional vertigo (BPPV),S085,loss_of_balance,4,6,7,0.857,0
+D006,Benign paroxysmal positional vertigo (BPPV),S086,unsteadiness,4,6,7,0.857,0
+D006,Benign paroxysmal positional vertigo (BPPV),S032,headache,3,6,7,0.857,0
+D007,Bronchial asthma,S026,high_fever,7,6,7,0.857,0
+D007,Bronchial asthma,S106,family_history,5,6,7,0.857,0
+D007,Bronchial asthma,S028,breathlessness,4,6,7,0.857,0
+D007,Bronchial asthma,S025,cough,4,6,7,0.857,0
+D007,Bronchial asthma,S015,fatigue,4,6,7,0.857,0
+D007,Bronchial asthma,S107,mucoid_sputum,4,6,7,0.857,0
+D008,Cervical spondylosis,S057,weakness_in_limbs,7,5,6,0.833,0
+D008,Cervical spondylosis,S063,neck_pain,5,5,6,0.833,0
+D008,Cervical spondylosis,S064,dizziness,4,5,6,0.833,0
+D008,Cervical spondylosis,S085,loss_of_balance,4,5,6,0.833,0
+D008,Cervical spondylosis,S038,back_pain,3,5,6,0.833,0
+D009,Chickenpox,S048,malaise,6,10,10,1.0,1
+D009,Chickenpox,S099,red_spots_over_body,3,10,10,1.0,1
+D009,Chickenpox,S026,high_fever,7,9,10,0.9,0
+D009,Chickenpox,S047,swelled_lymph_nodes,6,9,10,0.9,0
+D009,Chickenpox,S042,mild_fever,5,9,10,0.9,0
+D009,Chickenpox,S015,fatigue,4,9,10,0.9,0
+D009,Chickenpox,S036,loss_of_appetite,4,9,10,0.9,0
+D009,Chickenpox,S032,headache,3,9,10,0.9,0
+D009,Chickenpox,S002,skin_rash,3,9,10,0.9,0
+D009,Chickenpox,S022,lethargy,2,9,10,0.9,0
+D009,Chickenpox,S001,itching,1,9,10,0.9,0
+D010,Chronic cholestasis,S035,nausea,5,7,8,0.875,0
+D010,Chronic cholestasis,S012,vomiting,5,7,8,0.875,0
+D010,Chronic cholestasis,S040,abdominal_pain,4,7,8,0.875,0
+D010,Chronic cholestasis,S036,loss_of_appetite,4,7,8,0.875,0
+D010,Chronic cholestasis,S044,yellowing_of_eyes,4,7,8,0.875,0
+D010,Chronic cholestasis,S033,yellowish_skin,3,7,8,0.875,0
+D010,Chronic cholestasis,S001,itching,1,7,8,0.875,0
+D011,Common cold,S056,chest_pain,7,9,9,1.0,1
+D011,Common cold,S055,congestion,5,9,9,1.0,1
+D011,Common cold,S050,phlegm,5,9,9,1.0,1
+D011,Common cold,S052,redness_of_eyes,5,9,9,1.0,1
+D011,Common cold,S054,runny_nose,5,9,9,1.0,1
+D011,Common cold,S053,sinus_pressure,4,9,9,1.0,1
+D011,Common cold,S051,throat_irritation,4,9,9,1.0,1
+D011,Common cold,S088,loss_of_smell,3,9,9,1.0,1
+D011,Common cold,S097,muscle_pain,2,9,9,1.0,1
+D011,Common cold,S026,high_fever,7,8,9,0.889,0
+D011,Common cold,S048,malaise,6,8,9,0.889,0
+D011,Common cold,S047,swelled_lymph_nodes,6,8,9,0.889,0
+D011,Common cold,S004,continuous_sneezing,4,8,9,0.889,0
+D011,Common cold,S025,cough,4,8,9,0.889,0
+D011,Common cold,S015,fatigue,4,8,9,0.889,0
+D011,Common cold,S006,chills,3,8,9,0.889,0
+D011,Common cold,S032,headache,3,8,9,0.889,0
+D012,Dengue,S035,nausea,5,10,10,1.0,1
+D012,Dengue,S036,loss_of_appetite,4,10,10,1.0,1
+D012,Dengue,S037,pain_behind_the_eyes,4,10,10,1.0,1
+D012,Dengue,S038,back_pain,3,10,10,1.0,1
+D012,Dengue,S032,headache,3,10,10,1.0,1
+D012,Dengue,S026,high_fever,7,9,10,0.9,0
+D012,Dengue,S048,malaise,6,9,10,0.9,0
+D012,Dengue,S012,vomiting,5,9,10,0.9,0
+D012,Dengue,S015,fatigue,4,9,10,0.9,0
+D012,Dengue,S006,chills,3,9,10,0.9,0
+D012,Dengue,S007,joint_pain,3,9,10,0.9,0
+D012,Dengue,S099,red_spots_over_body,3,9,10,0.9,0
+D012,Dengue,S002,skin_rash,3,9,10,0.9,0
+D012,Dengue,S097,muscle_pain,2,9,10,0.9,0
+D013,Diabetes,S104,increased_appetite,5,9,9,1.0,1
+D013,Diabetes,S105,polyuria,4,9,9,1.0,1
+D013,Diabetes,S049,blurred_and_distorted_vision,5,8,9,0.889,0
+D013,Diabetes,S024,irregular_sugar_level,5,8,9,0.889,0
+D013,Diabetes,S021,restlessness,5,8,9,0.889,0
+D013,Diabetes,S074,excessive_hunger,4,8,9,0.889,0
+D013,Diabetes,S015,fatigue,4,8,9,0.889,0
+D013,Diabetes,S067,obesity,4,8,9,0.889,0
+D013,Diabetes,S020,weight_loss,3,8,9,0.889,0
+D013,Diabetes,S022,lethargy,2,8,9,0.889,0
+D014,Dimorphic hemorrhoids (piles),S062,irritation_in_anus,6,5,6,0.833,0
+D014,Dimorphic hemorrhoids (piles),S060,pain_in_anal_region,6,5,6,0.833,0
+D014,Dimorphic hemorrhoids (piles),S061,bloody_stool,5,5,6,0.833,0
+D014,Dimorphic hemorrhoids (piles),S059,pain_during_bowel_movements,5,5,6,0.833,0
+D014,Dimorphic hemorrhoids (piles),S039,constipation,4,5,6,0.833,0
+D015,Drug reaction,S013,burning_micturition,6,5,6,0.833,0
+D015,Drug reaction,S014,spotting_urination,6,5,6,0.833,0
+D015,Drug reaction,S008,stomach_pain,5,5,6,0.833,0
+D015,Drug reaction,S002,skin_rash,3,5,6,0.833,0
+D015,Drug reaction,S001,itching,1,5,6,0.833,0
+D016,Fungal infection,S102,dyschromic_patches,6,4,5,0.8,0
+D016,Fungal infection,S003,nodal_skin_eruptions,4,4,5,0.8,0
+D016,Fungal infection,S002,skin_rash,3,4,5,0.8,0
+D016,Fungal infection,S001,itching,1,4,5,0.8,0
+D017,Gastroenteritis,S041,diarrhoea,6,4,5,0.8,0
+D017,Gastroenteritis,S012,vomiting,5,4,5,0.8,0
+D017,Gastroenteritis,S030,dehydration,4,4,5,0.8,0
+D017,Gastroenteritis,S027,sunken_eyes,3,4,5,0.8,0
+D018,GERD,S056,chest_pain,7,6,7,0.857,0
+D018,GERD,S008,stomach_pain,5,6,7,0.857,0
+D018,GERD,S012,vomiting,5,6,7,0.857,0
+D018,GERD,S025,cough,4,6,7,0.857,0
+D018,GERD,S010,ulcers_on_tongue,4,6,7,0.857,0
+D018,GERD,S009,acidity,3,6,7,0.857,0
+D019,Heart attack,S056,chest_pain,7,4,5,0.8,0
+D019,Heart attack,S012,vomiting,5,4,5,0.8,0
+D019,Heart attack,S028,breathlessness,4,4,5,0.8,0
+D019,Heart attack,S029,sweating,3,4,5,0.8,0
+D020,Hepatitis A,S042,mild_fever,5,9,9,1.0,1
+D020,Hepatitis A,S044,yellowing_of_eyes,4,9,9,1.0,1
+D020,Hepatitis A,S097,muscle_pain,2,9,9,1.0,1
+D020,Hepatitis A,S041,diarrhoea,6,8,9,0.889,0
+D020,Hepatitis A,S035,nausea,5,8,9,0.889,0
+D020,Hepatitis A,S012,vomiting,5,8,9,0.889,0
+D020,Hepatitis A,S040,abdominal_pain,4,8,9,0.889,0
+D020,Hepatitis A,S034,dark_urine,4,8,9,0.889,0
+D020,Hepatitis A,S036,loss_of_appetite,4,8,9,0.889,0
+D020,Hepatitis A,S007,joint_pain,3,8,9,0.889,0
+D020,Hepatitis A,S033,yellowish_skin,3,8,9,0.889,0
+D021,Hepatitis B,S048,malaise,6,9,9,1.0,1
+D021,Hepatitis B,S111,receiving_blood_transfusion,5,9,9,1.0,1
+D021,Hepatitis B,S044,yellowing_of_eyes,4,9,9,1.0,1
+D021,Hepatitis B,S112,receiving_unsterile_injections,2,9,9,1.0,1
+D021,Hepatitis B,S040,abdominal_pain,4,8,9,0.889,0
+D021,Hepatitis B,S034,dark_urine,4,8,9,0.889,0
+D021,Hepatitis B,S015,fatigue,4,8,9,0.889,0
+D021,Hepatitis B,S036,loss_of_appetite,4,8,9,0.889,0
+D021,Hepatitis B,S043,yellow_urine,4,8,9,0.889,0
+D021,Hepatitis B,S033,yellowish_skin,3,8,9,0.889,0
+D021,Hepatitis B,S022,lethargy,2,8,9,0.889,0
+D021,Hepatitis B,S001,itching,1,8,9,0.889,0
+D022,Hepatitis C,S106,family_history,5,6,7,0.857,0
+D022,Hepatitis C,S035,nausea,5,6,7,0.857,0
+D022,Hepatitis C,S015,fatigue,4,6,7,0.857,0
+D022,Hepatitis C,S036,loss_of_appetite,4,6,7,0.857,0
+D022,Hepatitis C,S044,yellowing_of_eyes,4,6,7,0.857,0
+D022,Hepatitis C,S033,yellowish_skin,3,6,7,0.857,0
+D023,Hepatitis D,S035,nausea,5,9,10,0.9,0
+D023,Hepatitis D,S012,vomiting,5,9,10,0.9,0
+D023,Hepatitis D,S040,abdominal_pain,4,9,10,0.9,0
+D023,Hepatitis D,S034,dark_urine,4,9,10,0.9,0
+D023,Hepatitis D,S015,fatigue,4,9,10,0.9,0
+D023,Hepatitis D,S036,loss_of_appetite,4,9,10,0.9,0
+D023,Hepatitis D,S044,yellowing_of_eyes,4,9,10,0.9,0
+D023,Hepatitis D,S007,joint_pain,3,9,10,0.9,0
+D023,Hepatitis D,S033,yellowish_skin,3,9,10,0.9,0
+D024,Hepatitis E,S113,coma,7,9,9,1.0,1
+D024,Hepatitis E,S114,stomach_bleeding,6,9,9,1.0,1
+D024,Hepatitis E,S040,abdominal_pain,4,9,9,1.0,1
+D024,Hepatitis E,S036,loss_of_appetite,4,9,9,1.0,1
+D024,Hepatitis E,S044,yellowing_of_eyes,4,9,9,1.0,1
+D024,Hepatitis E,S026,high_fever,7,8,9,0.889,0
+D024,Hepatitis E,S045,acute_liver_failure,6,8,9,0.889,0
+D024,Hepatitis E,S035,nausea,5,8,9,0.889,0
+D024,Hepatitis E,S012,vomiting,5,8,9,0.889,0
+D024,Hepatitis E,S034,dark_urine,4,8,9,0.889,0
+D024,Hepatitis E,S015,fatigue,4,8,9,0.889,0
+D024,Hepatitis E,S007,joint_pain,3,8,9,0.889,0
+D024,Hepatitis E,S033,yellowish_skin,3,8,9,0.889,0
+D025,Hypertension,S056,chest_pain,7,5,6,0.833,0
+D025,Hypertension,S064,dizziness,4,5,6,0.833,0
+D025,Hypertension,S085,loss_of_balance,4,5,6,0.833,0
+D025,Hypertension,S032,headache,3,5,6,0.833,0
+D025,Hypertension,S109,lack_of_concentration,3,5,6,0.833,0
+D026,Hyperthyroidism,S101,abnormal_menstruation,6,9,9,1.0,1
+D026,Hyperthyroidism,S096,irritability,2,9,9,1.0,1
+D026,Hyperthyroidism,S080,muscle_weakness,2,9,9,1.0,1
+D026,Hyperthyroidism,S041,diarrhoea,6,8,9,0.889,0
+D026,Hyperthyroidism,S058,fast_heart_rate,5,8,9,0.889,0
+D026,Hyperthyroidism,S021,restlessness,5,8,9,0.889,0
+D026,Hyperthyroidism,S074,excessive_hunger,4,8,9,0.889,0
+D026,Hyperthyroidism,S015,fatigue,4,8,9,0.889,0
+D026,Hyperthyroidism,S019,mood_swings,3,8,9,0.889,0
+D026,Hyperthyroidism,S029,sweating,3,8,9,0.889,0
+D026,Hyperthyroidism,S020,weight_loss,3,8,9,0.889,0
+D027,Hypoglycemia,S074,excessive_hunger,4,9,9,1.0,1
+D027,Hypoglycemia,S120,palpitations,4,9,9,1.0,1
+D027,Hypoglycemia,S077,slurred_speech,4,9,9,1.0,1
+D027,Hypoglycemia,S096,irritability,2,9,9,1.0,1
+D027,Hypoglycemia,S049,blurred_and_distorted_vision,5,8,9,0.889,0
+D027,Hypoglycemia,S035,nausea,5,8,9,0.889,0
+D027,Hypoglycemia,S012,vomiting,5,8,9,0.889,0
+D027,Hypoglycemia,S017,anxiety,4,8,9,0.889,0
+D027,Hypoglycemia,S076,drying_and_tingling_lips,4,8,9,0.889,0
+D027,Hypoglycemia,S015,fatigue,4,8,9,0.889,0
+D027,Hypoglycemia,S032,headache,3,8,9,0.889,0
+D027,Hypoglycemia,S029,sweating,3,8,9,0.889,0
+D028,Hypothyroidism,S101,abnormal_menstruation,6,8,8,1.0,1
+D028,Hypothyroidism,S071,enlarged_thyroid,6,8,8,1.0,1
+D028,Hypothyroidism,S072,brittle_nails,5,8,8,1.0,1
+D028,Hypothyroidism,S073,swollen_extremities,5,8,8,1.0,1
+D028,Hypothyroidism,S095,depression,3,8,8,1.0,1
+D028,Hypothyroidism,S096,irritability,2,8,8,1.0,1
+D028,Hypothyroidism,S018,cold_hands_and_feet,5,7,8,0.875,0
+D028,Hypothyroidism,S070,puffy_face_and_eyes,5,7,8,0.875,0
+D028,Hypothyroidism,S064,dizziness,4,7,8,0.875,0
+D028,Hypothyroidism,S015,fatigue,4,7,8,0.875,0
+D028,Hypothyroidism,S019,mood_swings,3,7,8,0.875,0
+D028,Hypothyroidism,S016,weight_gain,3,7,8,0.875,0
+D028,Hypothyroidism,S022,lethargy,2,7,8,0.875,0
+D029,Impetigo,S026,high_fever,7,5,6,0.833,0
+D029,Impetigo,S129,blister,4,5,6,0.833,0
+D029,Impetigo,S002,skin_rash,3,5,6,0.833,0
+D029,Impetigo,S131,yellow_crust_ooze,3,5,6,0.833,0
+D029,Impetigo,S130,red_sore_around_nose,2,5,6,0.833,0
+D030,Jaundice,S026,high_fever,7,8,9,0.889,0
+D030,Jaundice,S012,vomiting,5,8,9,0.889,0
+D030,Jaundice,S040,abdominal_pain,4,8,9,0.889,0
+D030,Jaundice,S034,dark_urine,4,8,9,0.889,0
+D030,Jaundice,S015,fatigue,4,8,9,0.889,0
+D030,Jaundice,S020,weight_loss,3,8,9,0.889,0
+D030,Jaundice,S033,yellowish_skin,3,8,9,0.889,0
+D030,Jaundice,S001,itching,1,8,9,0.889,0
+D031,Malaria,S097,muscle_pain,2,8,8,1.0,1
+D031,Malaria,S026,high_fever,7,7,8,0.875,0
+D031,Malaria,S041,diarrhoea,6,7,8,0.875,0
+D031,Malaria,S035,nausea,5,7,8,0.875,0
+D031,Malaria,S012,vomiting,5,7,8,0.875,0
+D031,Malaria,S006,chills,3,7,8,0.875,0
+D031,Malaria,S032,headache,3,7,8,0.875,0
+D031,Malaria,S029,sweating,3,7,8,0.875,0
+D032,Migraine,S049,blurred_and_distorted_vision,5,9,10,0.9,0
+D032,Migraine,S031,indigestion,5,9,10,0.9,0
+D032,Migraine,S074,excessive_hunger,4,9,10,0.9,0
+D032,Migraine,S081,stiff_neck,4,9,10,0.9,0
+D032,Migraine,S009,acidity,3,9,10,0.9,0
+D032,Migraine,S095,depression,3,9,10,0.9,0
+D032,Migraine,S032,headache,3,9,10,0.9,0
+D032,Migraine,S110,visual_disturbances,3,9,10,0.9,0
+D032,Migraine,S096,irritability,2,9,10,0.9,0
+D033,Osteoarthritis,S063,neck_pain,5,6,7,0.857,0
+D033,Osteoarthritis,S082,swelling_joints,5,6,7,0.857,0
+D033,Osteoarthritis,S007,joint_pain,3,6,7,0.857,0
+D033,Osteoarthritis,S078,knee_pain,3,6,7,0.857,0
+D033,Osteoarthritis,S079,hip_joint_pain,2,6,7,0.857,0
+D033,Osteoarthritis,S121,painful_walking,2,6,7,0.857,0
+D034,Paralysis (brain hemorrhage),S012,vomiting,5,4,5,0.8,0
+D034,Paralysis (brain hemorrhage),S087,weakness_of_one_body_side,4,4,5,0.8,0
+D034,Paralysis (brain hemorrhage),S032,headache,3,4,5,0.8,0
+D034,Paralysis (brain hemorrhage),S098,altered_sensorium,2,4,5,0.8,0
+D035,Peptic ulcer disease,S031,indigestion,5,6,7,0.857,0
+D035,Peptic ulcer disease,S092,passage_of_gases,5,6,7,0.857,0
+D035,Peptic ulcer disease,S012,vomiting,5,6,7,0.857,0
+D035,Peptic ulcer disease,S040,abdominal_pain,4,6,7,0.857,0
+D035,Peptic ulcer disease,S093,internal_itching,4,6,7,0.857,0
+D035,Peptic ulcer disease,S036,loss_of_appetite,4,6,7,0.857,0
+D036,Pneumonia,S056,chest_pain,7,9,9,1.0,1
+D036,Pneumonia,S058,fast_heart_rate,5,9,9,1.0,1
+D036,Pneumonia,S108,rusty_sputum,4,9,9,1.0,1
+D036,Pneumonia,S026,high_fever,7,8,9,0.889,0
+D036,Pneumonia,S048,malaise,6,8,9,0.889,0
+D036,Pneumonia,S050,phlegm,5,8,9,0.889,0
+D036,Pneumonia,S028,breathlessness,4,8,9,0.889,0
+D036,Pneumonia,S025,cough,4,8,9,0.889,0
+D036,Pneumonia,S015,fatigue,4,8,9,0.889,0
+D036,Pneumonia,S006,chills,3,8,9,0.889,0
+D036,Pneumonia,S029,sweating,3,8,9,0.889,0
+D037,Psoriasis,S007,joint_pain,3,6,7,0.857,0
+D037,Psoriasis,S125,skin_peeling,3,6,7,0.857,0
+D037,Psoriasis,S002,skin_rash,3,6,7,0.857,0
+D037,Psoriasis,S128,inflammatory_nails,2,6,7,0.857,0
+D037,Psoriasis,S126,silver_like_dusting,2,6,7,0.857,0
+D037,Psoriasis,S127,small_dents_in_nails,2,6,7,0.857,0
+D038,Tuberculosis,S056,chest_pain,7,9,9,1.0,1
+D038,Tuberculosis,S048,malaise,6,9,9,1.0,1
+D038,Tuberculosis,S047,swelled_lymph_nodes,6,9,9,1.0,1
+D038,Tuberculosis,S118,blood_in_sputum,5,9,9,1.0,1
+D038,Tuberculosis,S042,mild_fever,5,9,9,1.0,1
+D038,Tuberculosis,S050,phlegm,5,9,9,1.0,1
+D038,Tuberculosis,S036,loss_of_appetite,4,9,9,1.0,1
+D038,Tuberculosis,S044,yellowing_of_eyes,4,9,9,1.0,1
+D038,Tuberculosis,S026,high_fever,7,8,9,0.889,0
+D038,Tuberculosis,S012,vomiting,5,8,9,0.889,0
+D038,Tuberculosis,S028,breathlessness,4,8,9,0.889,0
+D038,Tuberculosis,S025,cough,4,8,9,0.889,0
+D038,Tuberculosis,S015,fatigue,4,8,9,0.889,0
+D038,Tuberculosis,S006,chills,3,8,9,0.889,0
+D038,Tuberculosis,S029,sweating,3,8,9,0.889,0
+D038,Tuberculosis,S020,weight_loss,3,8,9,0.889,0
+D039,Typhoid,S026,high_fever,7,9,9,1.0,1
+D039,Typhoid,S015,fatigue,4,9,9,1.0,1
+D039,Typhoid,S006,chills,3,9,9,1.0,1
+D039,Typhoid,S041,diarrhoea,6,8,9,0.889,0
+D039,Typhoid,S035,nausea,5,8,9,0.889,0
+D039,Typhoid,S094,toxic_look_typhos,5,8,9,0.889,0
+D039,Typhoid,S012,vomiting,5,8,9,0.889,0
+D039,Typhoid,S040,abdominal_pain,4,8,9,0.889,0
+D039,Typhoid,S100,belly_pain,4,8,9,0.889,0
+D039,Typhoid,S039,constipation,4,8,9,0.889,0
+D039,Typhoid,S032,headache,3,8,9,0.889,0
+D040,Urinary tract infection,S013,burning_micturition,6,4,5,0.8,0
+D040,Urinary tract infection,S091,continuous_feel_of_urine,6,4,5,0.8,0
+D040,Urinary tract infection,S090,foul_smell_of_urine,5,4,5,0.8,0
+D040,Urinary tract infection,S089,bladder_discomfort,4,4,5,0.8,0
+D041,Varicose veins,S119,prominent_veins_on_calf,6,7,8,0.875,0
+D041,Varicose veins,S069,swollen_blood_vessels,5,7,8,0.875,0
+D041,Varicose veins,S068,swollen_legs,5,7,8,0.875,0
+D041,Varicose veins,S066,bruising,4,7,8,0.875,0
+D041,Varicose veins,S065,cramps,4,7,8,0.875,0
+D041,Varicose veins,S015,fatigue,4,7,8,0.875,0
+D041,Varicose veins,S067,obesity,4,7,8,0.875,0

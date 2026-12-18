@@ -1,0 +1,9 @@
+# Keep identical bytes on Windows and Linux: checksums, shell scripts and CSV parsing depend on it.
+* text=auto
+*.sh    text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.ps1   text eol=crlf
+*.csv   -text
+*.jsonl -text
+*.zip   binary

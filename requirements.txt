@@ -1,0 +1,7 @@
+# Runtime dependencies. Ranges, not pins: the exact versions that get installed are saved to requirements.lock.txt
+numpy>=1.26,<3
+pandas>=2.0,<4
+scikit-learn>=1.3,<2
+
+fastapi==0.168.1
+python-dotenv==1.2.4

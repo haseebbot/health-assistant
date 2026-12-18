@@ -1,0 +1,40 @@
+{
+  "data_hash": "8b6c7b9453f7cecb",
+  "coverage": {
+    "description": {
+      "total": 41,
+      "approved": 0,
+      "edited": 0,
+      "rejected": 0,
+      "pending": 41
+    },
+    "symptom_link": {
+      "total": 321,
+      "approved": 0,
+      "edited": 0,
+      "rejected": 0,
+      "pending": 321
+    },
+    "precaution": {
+      "total": 162,
+      "approved": 0,
+      "edited": 0,
+      "rejected": 0,
+      "pending": 162
+    },
+    "severity": {
+      "total": 131,
+      "approved": 0,
+      "edited": 0,
+      "rejected": 0,
+      "pending": 131
+    },
+    "_overall": {
+      "total": 655,
+      "verified": 0,
+      "verified_pct": 0.0
+    }
+  },
+  "fully_verified": false,
+  "integrity_ok": true
+}

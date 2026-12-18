@@ -1,0 +1,132 @@
+symptom_id,symptom,display_name,feature_type,severity_weight,n_diseases,original_column_name
+S001,itching,itching,symptom,1,6,itching
+S002,skin_rash,skin rash,symptom,3,7,skin_rash
+S003,nodal_skin_eruptions,nodal skin eruptions,symptom,4,1,nodal_skin_eruptions
+S004,continuous_sneezing,continuous sneezing,symptom,4,2,continuous_sneezing
+S005,shivering,shivering,symptom,5,1,shivering
+S006,chills,chills,symptom,3,7,chills
+S007,joint_pain,joint pain,symptom,3,6,joint_pain
+S008,stomach_pain,stomach pain,symptom,5,2,stomach_pain
+S009,acidity,acidity,symptom,3,2,acidity
+S010,ulcers_on_tongue,ulcers on tongue,symptom,4,1,ulcers_on_tongue
+S011,muscle_wasting,muscle wasting,symptom,3,1,muscle_wasting
+S012,vomiting,vomiting,symptom,5,17,vomiting
+S013,burning_micturition,burning micturition,symptom,6,2,burning_micturition
+S014,spotting_urination,spotting urination,symptom,6,1,spotting_ urination
+S015,fatigue,fatigue,symptom,4,17,fatigue
+S016,weight_gain,weight gain,symptom,3,1,weight_gain
+S017,anxiety,anxiety,symptom,4,1,anxiety
+S018,cold_hands_and_feet,cold hands and feet,symptom,5,1,cold_hands_and_feets
+S019,mood_swings,mood swings,symptom,3,2,mood_swings
+S020,weight_loss,weight loss,symptom,3,4,weight_loss
+S021,restlessness,restlessness,symptom,5,2,restlessness
+S022,lethargy,lethargy,symptom,2,4,lethargy
+S023,patches_in_throat,patches in throat,symptom,6,1,patches_in_throat
+S024,irregular_sugar_level,irregular sugar level,symptom,5,1,irregular_sugar_level
+S025,cough,cough,symptom,4,5,cough
+S026,high_fever,high fever,symptom,7,12,high_fever
+S027,sunken_eyes,sunken eyes,symptom,3,1,sunken_eyes
+S028,breathlessness,breathlessness,symptom,4,4,breathlessness
+S029,sweating,sweating,symptom,3,6,sweating
+S030,dehydration,dehydration,symptom,4,1,dehydration
+S031,indigestion,indigestion,symptom,5,2,indigestion
+S032,headache,headache,symptom,3,10,headache
+S033,yellowish_skin,yellowish skin,symptom,3,8,yellowish_skin
+S034,dark_urine,dark urine,symptom,4,5,dark_urine
+S035,nausea,nausea,symptom,5,10,nausea
+S036,loss_of_appetite,loss of appetite,symptom,4,10,loss_of_appetite
+S037,pain_behind_the_eyes,pain behind the eyes,symptom,4,1,pain_behind_the_eyes
+S038,back_pain,back pain,symptom,3,2,back_pain
+S039,constipation,constipation,symptom,4,2,constipation
+S040,abdominal_pain,abdominal pain,symptom,4,9,abdominal_pain
+S041,diarrhoea,diarrhoea,symptom,6,5,diarrhoea
+S042,mild_fever,mild fever,symptom,5,3,mild_fever
+S043,yellow_urine,yellow urine,symptom,4,1,yellow_urine
+S044,yellowing_of_eyes,yellowing of eyes,symptom,4,7,yellowing_of_eyes
+S045,acute_liver_failure,acute liver failure,symptom,6,1,acute_liver_failure
+S046,swelling_of_stomach,swelling of stomach,symptom,7,1,swelling_of_stomach
+S047,swelled_lymph_nodes,swelled lymph nodes,symptom,6,3,swelled_lymph_nodes
+S048,malaise,malaise,symptom,6,6,malaise
+S049,blurred_and_distorted_vision,blurred and distorted vision,symptom,5,3,blurred_and_distorted_vision
+S050,phlegm,phlegm,symptom,5,3,phlegm
+S051,throat_irritation,throat irritation,symptom,4,1,throat_irritation
+S052,redness_of_eyes,redness of eyes,symptom,5,1,redness_of_eyes
+S053,sinus_pressure,sinus pressure,symptom,4,1,sinus_pressure
+S054,runny_nose,runny nose,symptom,5,1,runny_nose
+S055,congestion,congestion,symptom,5,1,congestion
+S056,chest_pain,chest pain,symptom,7,6,chest_pain
+S057,weakness_in_limbs,weakness in limbs,symptom,7,1,weakness_in_limbs
+S058,fast_heart_rate,fast heart rate,symptom,5,2,fast_heart_rate
+S059,pain_during_bowel_movements,pain during bowel movements,symptom,5,1,pain_during_bowel_movements
+S060,pain_in_anal_region,pain in anal region,symptom,6,1,pain_in_anal_region
+S061,bloody_stool,bloody stool,symptom,5,1,bloody_stool
+S062,irritation_in_anus,irritation in anus,symptom,6,1,irritation_in_anus
+S063,neck_pain,neck pain,symptom,5,2,neck_pain
+S064,dizziness,dizziness,symptom,4,3,dizziness
+S065,cramps,cramps,symptom,4,1,cramps
+S066,bruising,bruising,symptom,4,1,bruising
+S067,obesity,obesity,symptom,4,2,obesity
+S068,swollen_legs,swollen legs,symptom,5,1,swollen_legs
+S069,swollen_blood_vessels,swollen blood vessels,symptom,5,1,swollen_blood_vessels
+S070,puffy_face_and_eyes,puffy face and eyes,symptom,5,1,puffy_face_and_eyes
+S071,enlarged_thyroid,enlarged thyroid,symptom,6,1,enlarged_thyroid
+S072,brittle_nails,brittle nails,symptom,5,1,brittle_nails
+S073,swollen_extremities,swollen extremities,symptom,5,1,swollen_extremeties
+S074,excessive_hunger,excessive hunger,symptom,4,4,excessive_hunger
+S075,extra_marital_contacts,extra marital contacts,risk_factor_or_history,5,1,extra_marital_contacts
+S076,drying_and_tingling_lips,drying and tingling lips,symptom,4,1,drying_and_tingling_lips
+S077,slurred_speech,slurred speech,symptom,4,1,slurred_speech
+S078,knee_pain,knee pain,symptom,3,1,knee_pain
+S079,hip_joint_pain,hip joint pain,symptom,2,1,hip_joint_pain
+S080,muscle_weakness,muscle weakness,symptom,2,2,muscle_weakness
+S081,stiff_neck,stiff neck,symptom,4,2,stiff_neck
+S082,swelling_joints,swelling joints,symptom,5,2,swelling_joints
+S083,movement_stiffness,movement stiffness,symptom,5,1,movement_stiffness
+S084,spinning_movements,spinning movements,symptom,6,1,spinning_movements
+S085,loss_of_balance,loss of balance,symptom,4,3,loss_of_balance
+S086,unsteadiness,unsteadiness,symptom,4,1,unsteadiness
+S087,weakness_of_one_body_side,weakness of one body side,symptom,4,1,weakness_of_one_body_side
+S088,loss_of_smell,loss of smell,symptom,3,1,loss_of_smell
+S089,bladder_discomfort,bladder discomfort,symptom,4,1,bladder_discomfort
+S090,foul_smell_of_urine,foul smell of urine,symptom,5,1,foul_smell_of urine
+S091,continuous_feel_of_urine,continuous feel of urine,symptom,6,1,continuous_feel_of_urine
+S092,passage_of_gases,passage of gases,symptom,5,1,passage_of_gases
+S093,internal_itching,internal itching,symptom,4,1,internal_itching
+S094,toxic_look_typhos,toxic look (typhos),symptom,5,1,toxic_look_(typhos)
+S095,depression,depression,symptom,3,2,depression
+S096,irritability,irritability,symptom,2,4,irritability
+S097,muscle_pain,muscle pain,symptom,2,4,muscle_pain
+S098,altered_sensorium,altered sensorium,symptom,2,1,altered_sensorium
+S099,red_spots_over_body,red spots over body,symptom,3,2,red_spots_over_body
+S100,belly_pain,belly pain,symptom,4,1,belly_pain
+S101,abnormal_menstruation,abnormal menstruation,symptom,6,2,abnormal_menstruation
+S102,dyschromic_patches,dyschromic patches,symptom,6,1,dischromic _patches
+S103,watering_from_eyes,watering from eyes,symptom,4,1,watering_from_eyes
+S104,increased_appetite,increased appetite,symptom,5,1,increased_appetite
+S105,polyuria,polyuria,symptom,4,1,polyuria
+S106,family_history,family history,risk_factor_or_history,5,2,family_history
+S107,mucoid_sputum,mucoid sputum,symptom,4,1,mucoid_sputum
+S108,rusty_sputum,rusty sputum,symptom,4,1,rusty_sputum
+S109,lack_of_concentration,lack of concentration,symptom,3,1,lack_of_concentration
+S110,visual_disturbances,visual disturbances,symptom,3,1,visual_disturbances
+S111,receiving_blood_transfusion,receiving blood transfusion,risk_factor_or_history,5,1,receiving_blood_transfusion
+S112,receiving_unsterile_injections,receiving unsterile injections,risk_factor_or_history,2,1,receiving_unsterile_injections
+S113,coma,coma,symptom,7,1,coma
+S114,stomach_bleeding,stomach bleeding,symptom,6,1,stomach_bleeding
+S115,distention_of_abdomen,distention of abdomen,symptom,4,1,distention_of_abdomen
+S116,history_of_alcohol_consumption,history of alcohol consumption,risk_factor_or_history,5,1,history_of_alcohol_consumption
+S117,fluid_overload,fluid overload,symptom,4,1,fluid_overload
+S118,blood_in_sputum,blood in sputum,symptom,5,1,blood_in_sputum
+S119,prominent_veins_on_calf,prominent veins on calf,symptom,6,1,prominent_veins_on_calf
+S120,palpitations,palpitations,symptom,4,1,palpitations
+S121,painful_walking,painful walking,symptom,2,2,painful_walking
+S122,pus_filled_pimples,pus-filled pimples,symptom,2,1,pus_filled_pimples
+S123,blackheads,blackheads,symptom,2,1,blackheads
+S124,scarring,scarring,symptom,2,1,scurring
+S125,skin_peeling,skin peeling,symptom,3,1,skin_peeling
+S126,silver_like_dusting,silver like dusting,symptom,2,1,silver_like_dusting
+S127,small_dents_in_nails,small dents in nails,symptom,2,1,small_dents_in_nails
+S128,inflammatory_nails,inflammatory nails,symptom,2,1,inflammatory_nails
+S129,blister,blister,symptom,4,1,blister
+S130,red_sore_around_nose,red sore around nose,symptom,2,1,red_sore_around_nose
+S131,yellow_crust_ooze,yellow crust ooze,symptom,3,1,yellow_crust_ooze
